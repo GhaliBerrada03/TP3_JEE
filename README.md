@@ -38,3 +38,4 @@ springdi/
 
 ## 🚀 Lancer le projet
 
+<img width="1765" height="250" alt="Screenshot 2026-03-10 000413" src="https://github.com/user-attachments/assets/bae28f8c-5f50-4172-8a3c-fb1d4c03f7eb" />
